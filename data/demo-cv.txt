@@ -1,0 +1,28 @@
+Raj Aryan Singh
+github.com/RAJARYANSINGH0059 | linkedin.com/in/rajaryansingh1799
+test.self@example.com
+
+EDUCATION
+B.Tech, Electronics and Communication Engineering
+Faculty of Technology, University of Delhi (minor: AI/ML)
+
+PROJECTS
+Trust-Tag / Trust-Scan: ESP32-based logistics tamper detection
+- Tamper detection for logistics using ESP32 sensors and an embedded firmware.
+
+Project Aegis: Raspberry Pi and Bluetooth mesh
+- Offline mesh networking on Raspberry Pi nodes over Bluetooth.
+
+Payment Truth: ML app predicting true payment state
+- Machine learning model (Python, scikit-learn) with a React front end for payment status recommendations.
+
+CrowdTwin AI: crowd flow optimiser
+- Full-stack crowd flow optimisation tool built with Python and React.
+
+SKILLS
+Python, C++, ESP32, Raspberry Pi, Bluetooth, machine learning, scikit-learn, React, Git
+
+INTERESTS
+AI/ML, IoT and embedded systems, fintech, developer tools
+
+NOTE: TEST FIXTURE assembled from facts in the assignment prompt. It is NOT the candidate's real resume. Replace with the real CV before any real use.

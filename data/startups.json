@@ -1,0 +1,1342 @@
+{
+  "meta": {
+    "name": "FounderSignal India startup sample",
+    "generated_by": "scripts/build-data.mjs",
+    "accessed": "2026-12-06",
+    "selection_note": "Pool = 20 startups in the Google for Startups Accelerator: India 2026 cohort (an official, dated, public announcement), filtered to AI/ML, dev-tools, fintech, deep-tech and IoT/embedded relevance: 15 retained, 5 excluded.",
+    "counts": {
+      "sourced": 20,
+      "retained": 15,
+      "excluded": 5,
+      "founders": 36,
+      "published_emails": 0
+    },
+    "limitations": [
+      "Single-programme sample: biased toward Google-selected, funded startups.",
+      "Founder titles and bios are not in the sources, so none are stored.",
+      "No founder email is published in the sources used; all contacts are marked unavailable."
+    ]
+  },
+  "sources": [
+    {
+      "id": "google-gfs-2026",
+      "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+      "publisher": "Google India Blog (official)",
+      "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+      "published": "2026-07-08",
+      "accessed": "2026-12-06",
+      "kind": "primary-program-announcement"
+    },
+    {
+      "id": "inc42-gfs-2026",
+      "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+      "publisher": "Inc42 (secondary, trade press)",
+      "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+      "published": "2026-07-09",
+      "accessed": "2026-12-06",
+      "kind": "secondary-press"
+    }
+  ],
+  "startups": [
+    {
+      "id": "craftifai",
+      "name": "CraftifAI",
+      "website": "https://craftifai.com/",
+      "sectors": [
+        "ai-ml",
+        "iot-embedded",
+        "dev-tools",
+        "deep-tech"
+      ],
+      "keywords": [
+        "embedded",
+        "firmware",
+        "edge ai",
+        "iot",
+        "fpga",
+        "robotics",
+        "automotive",
+        "industrial",
+        "agentic"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2024,
+      "description": "Agentic AI platform that automates embedded software development, firmware generation and AI deployment for edge, IoT, robotics, automotive and industrial devices.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026 (cohort of 20 from ~2,500 applications).",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Raised $3 Mn from investors including Ankur Capital, IvyCap Ventures, Capital A and Antler (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Pratik Sharda",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Yashwant Dagar",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "h2loop",
+      "name": "H2Loop AI",
+      "website": "https://www.h2loop.ai/",
+      "sectors": [
+        "ai-ml",
+        "dev-tools",
+        "iot-embedded",
+        "deep-tech"
+      ],
+      "keywords": [
+        "embedded",
+        "system software",
+        "coding models",
+        "debugging",
+        "semiconductors",
+        "robotics",
+        "automotive",
+        "telecom",
+        "aerospace",
+        "defence"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2024,
+      "description": "Domain-specific AI models and coding tools that automate embedded and system software development for hardware systems.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Backed by Speciale Invest and 3one4 Capital (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Sairanjan Mishra",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Pulkit Agrawal",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "dodo-payments",
+      "name": "Dodo Payments",
+      "website": "https://dodopayments.com/",
+      "sectors": [
+        "fintech",
+        "b2b-saas",
+        "dev-tools"
+      ],
+      "keywords": [
+        "payments",
+        "merchant of record",
+        "billing",
+        "subscriptions",
+        "tax compliance",
+        "fraud",
+        "cross-border",
+        "saas",
+        "api"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2024,
+      "description": "Merchant-of-record platform for SaaS, AI and digital businesses: global payments, billing, subscriptions, tax compliance and fraud management across 150+ countries.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Backed by Antler, 100Unicorns and Venture Catalysts (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Rishabh Goel",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Ayush Agarwal",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "tartanhq",
+      "name": "TartanHQ",
+      "website": "https://www.tartanhq.com/",
+      "sectors": [
+        "b2b-saas",
+        "fintech",
+        "dev-tools",
+        "ai-ml"
+      ],
+      "keywords": [
+        "api",
+        "integration",
+        "hrms",
+        "payroll",
+        "income verification",
+        "identity verification",
+        "onboarding",
+        "compliance",
+        "workflow automation"
+      ],
+      "location": {
+        "hq": "Delhi NCR",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2021,
+      "description": "AI-native unified API platform connecting enterprises to 80+ HRMS/payroll systems; real-time data sync, employment and income verification, identity verification.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Pramey Jain",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Meet Semlani",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "onfinanceai",
+      "name": "OnFinanceAI",
+      "website": "https://www.onfinance.ai/",
+      "sectors": [
+        "fintech",
+        "ai-ml",
+        "b2b-saas"
+      ],
+      "keywords": [
+        "agents",
+        "compliance",
+        "risk",
+        "audit",
+        "regulatory",
+        "banks",
+        "insurers",
+        "llm",
+        "research"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": "Inc42 text reads \"Bengalur\"; treated as Bengaluru."
+      },
+      "founded": 2023,
+      "description": "Agentic AI platforms (NeoGPT) automating compliance, risk, audit, research and regulatory workflows for banks, insurers and asset managers.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Raised over $5 Mn from investors including Peak XV Partners and Silverneedle Ventures (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Anuj Srivastava",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Priyesh Srivastava",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "binocs",
+      "name": "Binocs",
+      "website": "https://binocs.co/",
+      "sectors": [
+        "fintech",
+        "ai-ml",
+        "b2b-saas"
+      ],
+      "keywords": [
+        "due diligence",
+        "financial analysis",
+        "deal sourcing",
+        "portfolio monitoring",
+        "investment research",
+        "agentic"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2022,
+      "description": "Agentic AI platform automating commercial due diligence, financial analysis, deal sourcing, portfolio monitoring and investment research for enterprises.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Cap table includes BEENEXT, Arkam Ventures, Accel, Blume Ventures and Better Capital (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Tonmoy Shingal",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Pankaj Garg",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "pipeshift",
+      "name": "Pipeshift",
+      "website": "https://pipeshift.com/",
+      "sectors": [
+        "ai-ml",
+        "dev-tools",
+        "infra-cloud"
+      ],
+      "keywords": [
+        "inference",
+        "open-source models",
+        "llm",
+        "deployment",
+        "orchestration",
+        "low latency",
+        "agents",
+        "mlops"
+      ],
+      "location": {
+        "hq": "San Francisco and Bengaluru",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "office",
+        "note": null
+      },
+      "founded": 2024,
+      "description": "AI infrastructure platform for deploying, orchestrating and scaling open-source AI models with low-latency inference across cloud and on-premise environments.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Part of Y Combinator Summer 2024 (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Arko Chattopadhyay",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Enrique Ferrao",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Pranav Reddy",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "potpieai",
+      "name": "PotpieAI",
+      "website": "https://potpie.ai/",
+      "sectors": [
+        "ai-ml",
+        "dev-tools"
+      ],
+      "keywords": [
+        "knowledge graph",
+        "codebase",
+        "agents",
+        "debugging",
+        "logs",
+        "apis",
+        "context"
+      ],
+      "location": {
+        "hq": "San Francisco",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "unknown",
+        "note": null
+      },
+      "founded": 2023,
+      "description": "AI context layer that builds a knowledge graph of codebases, docs, tickets, logs and APIs so agents can reason about complex software systems.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Aditi Kothari",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Dhiren Mathur",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "proxgy",
+      "name": "Proxgy",
+      "website": "https://www.proxgy.com/",
+      "sectors": [
+        "iot-embedded",
+        "deep-tech",
+        "ai-ml",
+        "b2b-saas"
+      ],
+      "keywords": [
+        "iot",
+        "wearables",
+        "smart hat",
+        "industrial",
+        "safety",
+        "frontline workers",
+        "saas",
+        "agentic workflows"
+      ],
+      "location": {
+        "hq": "Delhi NCR",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2020,
+      "description": "AI and IoT-powered smart wearables and industrial solutions (SmartHat, Sleefe, Lockator, AudioPod) improving safety, connectivity and productivity of frontline workers.",
+      "signals": [
+        {
+          "text": "Described by Google as a Series-A deep-tech startup merging IoT, SaaS and AI.",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Raised more than $7.7 Mn from investors including Nikhil Kamath and LetsVenture (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Pulkit Ahuja",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Harish Verma",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "aurassure",
+      "name": "Aurassure",
+      "website": "https://aurassure.com/",
+      "sectors": [
+        "iot-embedded",
+        "ai-ml",
+        "climate"
+      ],
+      "keywords": [
+        "iot",
+        "sensors",
+        "air quality",
+        "hyperlocal",
+        "analytics",
+        "environmental monitoring",
+        "modular sensors"
+      ],
+      "location": {
+        "hq": "Bhubaneswar",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2022,
+      "description": "AI platform with modular IoT sensors delivering hyperlocal, real-time climate data such as air quality and water levels.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Backed by Rainmatter and Unicorn India Ventures (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Akanksha Priyadarshini",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Vamsi Krishna",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Raviteja Cherukuri",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Omprakash Patra",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "jidoka",
+      "name": "Jidoka",
+      "website": "https://www.jidoka-tech.ai/",
+      "sectors": [
+        "ai-ml",
+        "deep-tech",
+        "computer-vision"
+      ],
+      "keywords": [
+        "computer vision",
+        "inspection",
+        "defect detection",
+        "manufacturing",
+        "process optimisation",
+        "industrial ai"
+      ],
+      "location": {
+        "hq": "Chennai",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2018,
+      "description": "Computer-vision and industrial AI for automated visual quality inspection, defect detection and process guidance in manufacturing and logistics.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Sekar Udayamurthy",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Krishna Iyengar",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Vinodh Venkatesan",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "zeron",
+      "name": "Zeron",
+      "website": "https://zeron.one/",
+      "sectors": [
+        "cybersecurity",
+        "ai-ml",
+        "b2b-saas"
+      ],
+      "keywords": [
+        "security",
+        "attack surface",
+        "cyber risk",
+        "compliance",
+        "third-party risk",
+        "remediation",
+        "agents"
+      ],
+      "location": {
+        "hq": "Mumbai",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2020,
+      "description": "Platform to quantify, prioritise and manage cyber risk; AI security agents detect, prioritise and fix risks across code, cloud and vendors.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Backed by 100X.VC, Varanium Capital and Raise Financial Services (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Sanket Sarkar",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Snehanjan Chatterjee",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Swarnali Singha",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Santosh Jha",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "superbryn",
+      "name": "SuperBryn",
+      "website": "https://superbryn.com/",
+      "sectors": [
+        "ai-ml",
+        "dev-tools",
+        "voice-ai"
+      ],
+      "keywords": [
+        "voice ai",
+        "evaluation",
+        "observability",
+        "speech",
+        "accent recognition",
+        "reliability",
+        "agents",
+        "testing"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2025,
+      "description": "Reliability infrastructure for enterprise voice AI agents: evaluation, monitoring and continuous improvement, including accent and noisy-environment testing.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Nikkitha Shanker",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Neethu Mariam Joy",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "createos-nodeops",
+      "name": "CreateOS by NodeOps",
+      "website": "https://nodeops.network/",
+      "sectors": [
+        "dev-tools",
+        "infra-cloud",
+        "ai-ml"
+      ],
+      "keywords": [
+        "deployment",
+        "orchestration",
+        "decentralised cloud",
+        "ai workloads",
+        "blockchain nodes",
+        "developer platform"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2023,
+      "description": "Decentralised cloud platform (CreateOS) to deploy, manage and monetise blockchain nodes, AI workloads and decentralised apps with one-click orchestration.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Raised $5 Mn from investors including L1D and Blockchain Founders Fund (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Naman Kabra",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Pratik Balar",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "adalat-ai",
+      "name": "Adalat AI",
+      "website": "https://www.adalat.ai/",
+      "sectors": [
+        "ai-ml",
+        "legal-tech",
+        "b2b-saas"
+      ],
+      "keywords": [
+        "speech transcription",
+        "courtroom",
+        "workflow automation",
+        "case backlog",
+        "justice",
+        "nlp"
+      ],
+      "location": {
+        "hq": "Delhi NCR",
+        "source_id": "inc42-gfs-2026",
+        "india_presence": "hq",
+        "note": null
+      },
+      "founded": 2023,
+      "description": "Legal-tech startup automating clerical court tasks (speech transcription, courtroom dictation, workflow automation) to speed up case resolution in India.",
+      "signals": [
+        {
+          "text": "Selected for Google for Startups Accelerator: India 2026.",
+          "source_id": "google-gfs-2026"
+        },
+        {
+          "text": "Incubated at MIT (per Inc42).",
+          "source_id": "inc42-gfs-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Utkarsh Saxena",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        },
+        {
+          "name": "Arghya Bhattacharya",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-gfs-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-gfs-2026",
+          "title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+          "publisher": "Google India Blog (official)",
+          "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+          "published": "2026-07-08",
+          "accessed": "2026-12-06",
+          "kind": "primary-program-announcement"
+        },
+        {
+          "id": "inc42-gfs-2026",
+          "title": "Meet The 20 Startups Selected For Google's India Startup Accelerator 2026",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+          "published": "2026-07-09",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Aikenist",
+      "reason": "Healthcare/radiology AI: outside the stated interest areas."
+    },
+    {
+      "name": "Ayna",
+      "reason": "Fashion/e-commerce imagery: outside the stated interest areas."
+    },
+    {
+      "name": "FlexifyMe",
+      "reason": "Chronic-pain digital health: outside the stated interest areas."
+    },
+    {
+      "name": "Fitsol",
+      "reason": "Carbon/ESG tooling: adjacent at best; low relevance to embedded/AI/fintech focus."
+    },
+    {
+      "name": "Soundverse AI",
+      "reason": "Music GenAI; Inc42 lists HQ as New York."
+    }
+  ]
+}

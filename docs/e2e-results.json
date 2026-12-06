@@ -1,0 +1,237 @@
+[
+  {
+    "check": "lands on profile with empty state",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "short CV shows an error",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "name extracted",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "skills extracted",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "4 projects extracted",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "project role defaults to not confirmed",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "15 startups listed",
+    "pass": true,
+    "detail": "15"
+  },
+  {
+    "check": "top result is an embedded/AI-dev startup",
+    "pass": true,
+    "detail": "CraftifAI"
+  },
+  {
+    "check": "sorted by score descending",
+    "pass": true,
+    "detail": "[78, 74, 70, 68, 66]"
+  },
+  {
+    "check": "empty state on no match",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "search narrows results",
+    "pass": true,
+    "detail": "1"
+  },
+  {
+    "check": "sector filter works",
+    "pass": true,
+    "detail": "['Zeron']"
+  },
+  {
+    "check": "sort by name",
+    "pass": true,
+    "detail": "['Adalat AI', 'Aurassure', 'Binocs']"
+  },
+  {
+    "check": "company page shows founders w/ sources",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "contact is Unavailable (no invented email)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "score breakdown has 5 rows",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "disclaimer present",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "draft greets founder by first name",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "draft uses user-confirmed individual role",
+    "pass": true,
+    "detail": "Hi Pratik,\n\nI'm Raj Aryan Singh, studying B.Tech, Electronics and Communication Engineering, Faculty of Technology, University of Delhi. I built Trust-Tag / Trust-Scan, using ESP32, Embedded C/C++. I "
+  },
+  {
+    "check": "draft cites a sourced company fact",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "provenance panel lists claims",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no lint warning on generated draft",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "lint flags invented claim numbers",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "lint clears when text is clean",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "test send blocked for a startup domain",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "tracker row exists",
+    "pass": true,
+    "detail": "1"
+  },
+  {
+    "check": "tracker status test_sent",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "status + note update",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "tracker persists after reload",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "profile edits persist (roles, role=individual)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "JSON export has profile + tracker",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "CSV export has header + row",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "tracker empty state after clearing storage",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "import restores tracker",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "bad import rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "lab lists inferred candidates only",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "lab makes no network call until clicked",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "MX lookup sends only the domain",
+    "pass": true,
+    "detail": "['https://cloudflare-dns.com/dns-query?name=craftifai.com&type=MX']"
+  },
+  {
+    "check": "evidence without https source rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "evidence saved as Published only with source",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "cost table has 5 approaches",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "cost table recalculates",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "data page shows counts",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "mobile: no horizontal overflow",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "hostile CV text is inert",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no console errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no failed network requests",
+    "pass": true,
+    "detail": ""
+  }
+]

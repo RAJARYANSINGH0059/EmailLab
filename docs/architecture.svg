@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="system-ui,sans-serif" font-size="13">
+<rect width="900" height="470" fill="#fbf8f2"/>
+<text x="20" y="28" font-size="17" font-weight="700" fill="#2b2620">FounderSignal: everything runs in the browser</text>
+<g stroke="#2b2620" stroke-width="1.4" fill="#fff">
+<rect x="20" y="50" width="860" height="330" rx="10" fill="#f3ede1"/>
+<rect x="40" y="80" width="150" height="60" rx="6"/><rect x="40" y="170" width="150" height="60" rx="6"/><rect x="40" y="260" width="150" height="60" rx="6"/>
+<rect x="260" y="80" width="170" height="60" rx="6"/><rect x="260" y="170" width="170" height="60" rx="6"/><rect x="260" y="260" width="170" height="60" rx="6"/>
+<rect x="500" y="80" width="170" height="60" rx="6"/><rect x="500" y="170" width="170" height="60" rx="6"/><rect x="500" y="260" width="170" height="60" rx="6"/>
+<rect x="730" y="120" width="130" height="60" rx="6"/><rect x="730" y="230" width="130" height="60" rx="6"/>
+</g>
+<g fill="#2b2620" text-anchor="middle">
+<text x="115" y="106">CV (txt/md/pdf)</text><text x="115" y="124" font-size="11">stays in browser</text>
+<text x="115" y="196">cv-parser.js</text><text x="115" y="214" font-size="11">rules + lexicon.js</text>
+<text x="115" y="286">profile (editable)</text><text x="115" y="304" font-size="11">localStorage</text>
+<text x="345" y="106">data/startups.json</text><text x="345" y="124" font-size="11">sourced, audited</text>
+<text x="345" y="196">matching.js</text><text x="345" y="214" font-size="11">35/30/15/10/10 + evidence</text>
+<text x="345" y="286">drafts.js</text><text x="345" y="304" font-size="11">templates, claim→fact</text>
+<text x="585" y="106">app.js (SPA, CSP)</text><text x="585" y="124" font-size="11">escape-by-default</text>
+<text x="585" y="196">emaillab.js</text><text x="585" y="214" font-size="11">patterns, MX, costs</text>
+<text x="585" y="286">store.js / tracker</text><text x="585" y="304" font-size="11">CSV/JSON export</text>
+<text x="795" y="146">Cloudflare / Google</text><text x="795" y="162" font-size="11">DoH: domain only, on click</text>
+<text x="795" y="256">mailto: to YOU</text><text x="795" y="272" font-size="11">blocked for startup domains</text>
+</g>
+<g stroke="#8a6d3b" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M115 140V170"/><path d="M115 230V260"/><path d="M190 290H260"/><path d="M190 200H260"/><path d="M345 140V170"/><path d="M345 230V260"/><path d="M430 290H500"/><path d="M430 110H500"/><path d="M585 230V260"/><path d="M670 200H700V150H730"/><path d="M670 290H700V260H730"/>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8a6d3b"/></marker></defs>
+<text x="20" y="410" fill="#2b2620">Trust boundaries: no backend, no API keys. Network = own static files, optional pdf.js (jsDelivr), DoH on click.</text>
+<text x="20" y="432" fill="#2b2620">Never contacts founders. Guesses are never stored in the dataset or shown above "Inferred, unverified".</text>
+</svg>

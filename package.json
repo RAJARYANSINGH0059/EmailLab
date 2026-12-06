@@ -1,0 +1,14 @@
+{
+  "name": "foundersignal",
+  "version": "0.1.0",
+  "description": "Evidence-first cold-outreach planner for Indian startups. Zero API keys, no backend, deterministic matching.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "validate-data": "node scripts/validate-data.mjs",
+    "build-data": "node scripts/build-data.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "license": "MIT"
+}
