@@ -14,7 +14,7 @@
 3. The app never contacts founders. Test sends go to your own address only; the guard blocks startup domains.
 4. Deterministic, rule-based core. Same CV + same data = same output, so I can explain any score in an interview.
 
-**Reference research (no sign-up, no payment).** The brief's reference tool (Mapped, mpped.com) is paywalled and I did not sign up or pay. I could not open its pages from my environment and **I have not watched its product video**, so my understanding of its workflow comes from the brief, not from the tool. I have not yet watched Mapped's product video, so my picture of its workflow comes from the brief and from public descriptions of similar tools, not from using it. I did read public descriptions of adjacent job-outreach tools (source: a comparison article published by one of them, Applier, so vendor-biased; plus a product page for DM the Boss):
+**Reference research (no sign-up, no payment).** The brief's reference tool (Mapped, mpped.com) is paywalled and I did not sign up or pay. I could not open its pages from my build environment and I have not yet watched its product video, so my picture of its workflow comes from the brief and from public descriptions of similar tools, not from using it. I did read public descriptions of adjacent job-outreach tools (source: a comparison article published by one of them, Applier, so vendor-biased; plus a product page for DM the Boss):
 | Tool | What it does (per public description) | What it does not tell you |
 |---|---|---|
 | Applier, Apply Ops, Warmada, Jobfinder AI, JAAP | find a contact, draft, send from your Gmail, follow-ups at ~3/7 days | how the email was found or how reliable it is |
