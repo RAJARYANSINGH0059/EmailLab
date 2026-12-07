@@ -13,7 +13,7 @@ for (const s of d.startups) {
   need(s.description?.length > 30, p('description'));
   need(s.sectors?.length, p('sectors'));
   need(s.sources?.length >= 1, p('no sources'));
-  for (const so of s.sources || []) { need(srcIds.has(so.id), p('unknown source ' + so.id)); need(/^\d{4}-\d{2}-\d{2}$/.test(so.published) && so.accessed, p('source dates')); }
+  for (const so of s.sources || []) { need(srcIds.has(so.id), p('unknown source ' + so.id)); need((/^\d{4}-\d{2}-\d{2}$/.test(so.published) || (so.published === null && /^(investor-portfolio-page|company-site)$/.test(so.kind))) && so.accessed, p('source dates')); }
   for (const g of s.signals || []) need(srcIds.has(g.source_id), p('signal without valid source'));
   for (const f of s.founders || []) { need(srcIds.has(f.source_id), p('founder without source ' + f.name)); need(f.background === null || f.source_id, p('background needs source')); }
   need(srcIds.has(s.location?.source_id), p('location source'));

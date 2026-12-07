@@ -14,7 +14,7 @@
     "limitations": [
       "Two-programme sample (Google India accelerator, Peak XV Surge 12): biased toward selected, funded startups.",
       "The Google cohort was filtered by the demo profile's interests; the Surge additions were not. Retention rules therefore differ by source.",
-      "Surge companies have no website in the sources, so Email Lab has no domain for them.",
+      "Surge articles give no websites. Two were later found on a sourced page (Kello via Peak XV, August via its own site); the other five have none, so Email Lab has no domain for them.",
       "Founder titles and bios are not in the sources, so none are stored.",
       "No founder email is published in the sources used; all contacts are marked unavailable."
     ]
@@ -55,6 +55,24 @@
       "published": "2026-09-29",
       "accessed": "2026-12-06",
       "kind": "secondary-press"
+    },
+    {
+      "id": "peakxv-kello-page",
+      "title": "Kello: Peak XV portfolio page",
+      "publisher": "Peak XV Partners (investor, official)",
+      "url": "https://www.peakxv.com/companies/kello-ai",
+      "published": null,
+      "accessed": "2026-12-06",
+      "kind": "investor-portfolio-page"
+    },
+    {
+      "id": "august-site-about",
+      "title": "About August (company site)",
+      "publisher": "August AI (company, self-published)",
+      "url": "https://meetaugust.ai/about",
+      "published": null,
+      "accessed": "2026-12-06",
+      "kind": "company-site"
     }
   ],
   "startups": [
@@ -1339,7 +1357,7 @@
     {
       "id": "kello",
       "name": "Kello",
-      "website": null,
+      "website": "https://kello.ai/",
       "sectors": [
         "ai-ml",
         "b2b-saas"
@@ -1355,7 +1373,7 @@
         "hq": "Bengaluru",
         "source_id": "inc42-surge12-2026",
         "india_presence": "hq",
-        "note": "Website is not stated in the sources, so none is stored."
+        "note": null
       },
       "founded": 2025,
       "description": "AI-agent recruiting platform that researches talent pools and explains candidate fit.",
@@ -1404,6 +1422,15 @@
           "published": "2026-09-29",
           "accessed": "2026-12-06",
           "kind": "secondary-press"
+        },
+        {
+          "id": "peakxv-kello-page",
+          "title": "Kello: Peak XV portfolio page",
+          "publisher": "Peak XV Partners (investor, official)",
+          "url": "https://www.peakxv.com/companies/kello-ai",
+          "published": null,
+          "accessed": "2026-12-06",
+          "kind": "investor-portfolio-page"
         }
       ],
       "confidence": {
@@ -1650,7 +1677,7 @@
     {
       "id": "august-ai",
       "name": "August AI",
-      "website": null,
+      "website": "https://meetaugust.ai/",
       "sectors": [
         "ai-ml",
         "health"
@@ -1666,7 +1693,7 @@
         "hq": "Bengaluru",
         "source_id": "inc42-surge12-2026",
         "india_presence": "hq",
-        "note": "Website is not stated in the sources, so none is stored."
+        "note": null
       },
       "founded": 2022,
       "description": "AI health companion that helps users understand symptoms, medical reports and prescriptions.",
@@ -1713,6 +1740,15 @@
           "published": "2026-09-29",
           "accessed": "2026-12-06",
           "kind": "secondary-press"
+        },
+        {
+          "id": "august-site-about",
+          "title": "About August (company site)",
+          "publisher": "August AI (company, self-published)",
+          "url": "https://meetaugust.ai/about",
+          "published": null,
+          "accessed": "2026-12-06",
+          "kind": "company-site"
         }
       ],
       "confidence": {

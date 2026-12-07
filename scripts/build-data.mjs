@@ -43,6 +43,24 @@ const SOURCES = {
     accessed: ACCESSED,
     kind: 'secondary-press',
   },
+  peakxv_kello: {
+    id: 'peakxv-kello-page',
+    title: 'Kello: Peak XV portfolio page',
+    publisher: 'Peak XV Partners (investor, official)',
+    url: 'https://www.peakxv.com/companies/kello-ai',
+    published: null,
+    accessed: ACCESSED,
+    kind: 'investor-portfolio-page',
+  },
+  august_site: {
+    id: 'august-site-about',
+    title: 'About August (company site)',
+    publisher: 'August AI (company, self-published)',
+    url: 'https://meetaugust.ai/about',
+    published: null,
+    accessed: ACCESSED,
+    kind: 'company-site',
+  },
 };
 
 // f(name) -> founder as listed by Inc42. Role is NOT stated by the source, so we say so.
@@ -248,11 +266,12 @@ const surgeCo = (o) => ({
   website: null, hq_source: 'surge_inc42', india_presence: 'hq', fsrc: 'surge_inc42',
   hq_note: 'Website is not stated in the sources, so none is stored.',
   signals: [sig(SURGE, 'surge_inc42'), ...(o.funding ? [sig(`Raised ${o.funding} in total funding (per Inc42).`, 'surge_inc42')] : [])],
-  sources: o.ys === false ? ['surge_inc42'] : ['surge_inc42', 'surge_ys'],
   ...o,
+  sources: [...(o.ys === false ? ['surge_inc42'] : ['surge_inc42', 'surge_ys']), ...(o.extra || [])],
+  hq_note: o.website ? null : 'Website is not stated in the sources, so none is stored.',
 });
 const surgeCompanies = [
-  surgeCo({ id: 'kello', name: 'Kello', sectors: ['ai-ml', 'b2b-saas'], keywords: ['recruiting', 'agents', 'talent', 'candidate fit', 'hiring'], hq: 'Bengaluru', founded: 2025,
+  surgeCo({ id: 'kello', name: 'Kello', sectors: ['ai-ml', 'b2b-saas'], keywords: ['recruiting', 'agents', 'talent', 'candidate fit', 'hiring'], hq: 'Bengaluru', founded: 2025, website: 'https://kello.ai/', extra: ['peakxv_kello'],
     description: 'AI-agent recruiting platform that researches talent pools and explains candidate fit.', founders: ['Mona Gandhi', 'Subramanya Jingade'] }),
   surgeCo({ id: 'tribe-money', name: 'Tribe Money', sectors: ['fintech', 'ai-ml'], keywords: ['personal finance', 'expenses', 'investments', 'loans', 'aggregation'], hq: 'Delhi NCR', founded: 2025, funding: '$1 Mn', ys: false,
     description: 'AI personal finance companion that aggregates income, expenses, investments and loans.', founders: ['Aditya Varma', 'Himanshu Arora', 'Nikhil Shanker'] }),
@@ -260,7 +279,7 @@ const surgeCompanies = [
     description: 'Autonomous satellite swarms that use RF sensing and AI to detect and track radio signals.', founders: ['Siddhesh Naik', 'Adheesh Boratkar'] }),
   surgeCo({ id: 'riffle', name: 'Riffle', sectors: ['ai-ml', 'consumer'], keywords: ['music', 'browser', 'collaboration', 'ai co-producer', 'audio'], hq: 'Bengaluru', founded: 2025,
     description: 'Browser-based collaborative music studio with an AI co-producer.', founders: ['Akshay Deokuliar', 'Anurag Choudhary'] }),
-  surgeCo({ id: 'august-ai', name: 'August AI', sectors: ['ai-ml', 'health'], keywords: ['health', 'symptoms', 'medical reports', 'prescriptions', 'primary care'], hq: 'Bengaluru', founded: 2022, funding: '$3 Mn',
+  surgeCo({ id: 'august-ai', name: 'August AI', sectors: ['ai-ml', 'health'], keywords: ['health', 'symptoms', 'medical reports', 'prescriptions', 'primary care'], hq: 'Bengaluru', founded: 2022, funding: '$3 Mn', website: 'https://meetaugust.ai/', extra: ['august_site'],
     description: 'AI health companion that helps users understand symptoms, medical reports and prescriptions.', founders: ['Anuruddh Mishra'] }),
   surgeCo({ id: 'hoola-health', name: 'Hoola Health', sectors: ['health'], keywords: ['paediatric', 'pediatric', 'child health', 'care services'], hq: 'Bengaluru', founded: 2024, funding: '$5 Mn',
     description: 'Paediatric care services (formerly BabyMD), with plans to expand into paediatric dentistry.', founders: ['Deeksha Senguttuvan'] }),
@@ -327,7 +346,7 @@ const out = {
     limitations: [
       'Two-programme sample (Google India accelerator, Peak XV Surge 12): biased toward selected, funded startups.',
       'The Google cohort was filtered by the demo profile\'s interests; the Surge additions were not. Retention rules therefore differ by source.',
-      'Surge companies have no website in the sources, so Email Lab has no domain for them.',
+      'Surge articles give no websites. Two were later found on a sourced page (Kello via Peak XV, August via its own site); the other five have none, so Email Lab has no domain for them.',
       'Founder titles and bios are not in the sources, so none are stored.',
       'No founder email is published in the sources used; all contacts are marked unavailable.',
     ],
