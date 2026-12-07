@@ -16,3 +16,6 @@
 15. **What did the AI assistant do vs you?** [Fill honestly.] Be ready to explain parser, scorer, linter, and ladder line by line.
 16. **What's wrong with the product?** Tiny sample; lexicon misses skills; score weights unfitted; template prose; localStorage only.
 17. **How did you use the reference tool?** I didn't: paywalled; I didn't sign up or pay. I compared public descriptions of adjacent tools.
+18. **You couldn't find emails. What now?** Layered: public-source discovery table, pattern inheritance from any published colleague address, MX provider check, then the SMTP RCPT probe (no DATA, catch-all control, greylist-aware). Real founder addresses are unverified because my build environment had no DNS/port 25 and I did not contact third-party servers; the probe is tested against a mock server and ready to run.
+19. **Why not just buy a list?** Provenance and consent: purchased data can't be audited, and the brief is about method. Costs are in the Costs table.
+20. **Why does the probe have a control address?** A catch-all domain accepts any recipient, so a random never-existing address tells us whether "accepted" means anything.

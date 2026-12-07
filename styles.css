@@ -79,3 +79,6 @@ details>summary{cursor:pointer;font-weight:600}
   main{padding-top:20px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.eyebrow{font:600 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+h1 em{font-style:italic;color:var(--accent)}

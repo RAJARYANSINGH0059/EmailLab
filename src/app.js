@@ -6,7 +6,7 @@ import { generateDraft, lintDraft } from './drafts.js';
 import { EMAIL_STATUS, bestContact } from './emailstatus.js';
 import { LEXICON, SECTORS } from './lexicon.js';
 import * as store from './store.js';
-import { candidateAddresses, domainFromWebsite, lookupMX, buildEvidenceContact, costModel } from './emaillab.js';
+import { learnPattern, candidateAddresses, domainFromWebsite, lookupMX, buildEvidenceContact, costModel } from './emaillab.js';
 
 let S = store.load();
 let DATA = null;
@@ -370,11 +370,13 @@ function labView(cid, fi) {
   const c = DATA.startups.find((x) => x.id === cid) || DATA.startups[0];
   const idx = Math.min(Number(fi) || 0, c.founders.length - 1), f = c.founders[idx];
   const domain = domainFromWebsite(c.website);
-  const cands = candidateAddresses(f.name, domain);
+  const known = c.founders.map((x) => ({ name: x.name, address: ((S.evidence || {})[c.id + ':' + x.name] || {}).address })).filter((k) => k.address && (S.evidence[c.id + ':' + k.name] || {}).status === 'published_personal');
+  const hint = learnPattern(known, domain);
+  const cands = candidateAddresses(f.name, domain, 5, hint);
   const key = c.id + ':' + f.name;
   const ev = (S.evidence || {})[key];
   mount(view(), html`
-    <h1>Email Lab</h1>
+    <div class="eyebrow">Proof of work, not guesswork</div><h1>Email <em>Lab</em></h1>
     <p class="lede">Finding a founder's address is a hypothesis-testing problem. This lab never marks a guess as verified: only a public source you attach can raise an address above <em>Inferred, unverified</em>.</p>
     <div class="card">
       <div class="row"><label for="lab-c" style="margin:0">Startup</label><select id="lab-c" style="width:auto">${DATA.startups.map((x) => html`<option value="${x.id}" ${x.id === c.id ? 'selected' : ''}>${x.name}</option>`)}</select>
@@ -386,7 +388,7 @@ function labView(cid, fi) {
       <button class="primary" id="lab-mx" ${domain ? '' : 'disabled'}>Check MX records</button><div id="lab-mx-out" class="small" style="margin-top:10px" aria-live="polite"></div></div>
     <h2>2 · Candidate addresses (hypotheses)</h2>
     <div class="card">${cands.length ? html`<table><thead><tr><th>#</th><th>Candidate</th><th>Pattern</th><th>Status</th></tr></thead><tbody>${cands.map((x) => html`<tr><td>${x.rank}</td><td><code>${x.address}</code></td><td>${x.pattern}</td><td>${contactBadge(x.status)}</td></tr>`)}</tbody></table>
-      <p class="tiny muted">Order is a simplicity heuristic, not a measured frequency. These are not stored in the dataset and not used for sending. Next step is verification (see costs below) or finding a public source.</p>` : html`<p class="small muted">No candidates: need a usable domain and a founder name.</p>`}</div>
+      <p class="tiny muted">${hint ? `Order learned from a published address at this company (pattern ${hint}). ` : ''}Order is a simplicity heuristic, not a measured frequency. These are not stored in the dataset and not used for sending. Next step is verification (see costs below) or finding a public source.</p>` : html`<p class="small muted">No candidates: need a usable domain and a founder name.</p>`}</div>
     <h2>3 · Add evidence you found yourself</h2>
     <div class="card">${ev ? html`<div>${contactBadge(ev.status)} <strong>${ev.address}</strong> <a href="${ev.source_url}" target="_blank" rel="noopener noreferrer">source</a> <button class="ghost" id="lab-rm">Remove</button></div>` : html`
       <p class="small">Found the address on the founder's own site, a conference bio, or the company's contact page? Paste it with that page's URL. Only public pages; no LinkedIn scraping.</p>

@@ -30,16 +30,32 @@ export function domainFromWebsite(url) {
 }
 export const isValidDomain = (d) => DOMAIN_RE.test(String(d || '').toLowerCase());
 
-export function candidateAddresses(fullName, domain, limit = 5) {
+/** Pattern inheritance: if someone at this domain published their own address, the company's naming convention
+ *  is evidence for everyone else there. known = [{name, address}] from PUBLIC sources. Returns a pattern id or null. */
+export function learnPattern(known, domain) {
+  const votes = new Map();
+  for (const k of known || []) {
+    const n = normaliseName(k.name);
+    const [local, dom] = String(k.address || '').toLowerCase().split('@');
+    if (!n || !local || dom !== String(domain).toLowerCase()) continue;
+    const hit = PATTERNS.find(([, fn]) => fn(n) === local);
+    if (hit) votes.set(hit[0], (votes.get(hit[0]) || 0) + 1);
+  }
+  const top = [...votes.entries()].sort((a, b) => b[1] - a[1])[0];
+  return top ? top[0] : null;
+}
+
+export function candidateAddresses(fullName, domain, limit = 5, hint = null) {
   const n = normaliseName(fullName);
   if (!n || !isValidDomain(domain)) return [];
   const seen = new Set();
   const out = [];
-  for (const [pattern, fn] of PATTERNS) {
+  const ordered = hint ? [...PATTERNS.filter(([p]) => p === hint), ...PATTERNS.filter(([p]) => p !== hint)] : PATTERNS;
+  for (const [pattern, fn] of ordered) {
     const local = fn(n);
     if (!local || seen.has(local)) continue;
     seen.add(local);
-    out.push({ address: `${local}@${domain}`, pattern, status: 'inferred_unverified', rank: out.length + 1 });
+    out.push({ address: `${local}@${domain}`, pattern, status: 'inferred_unverified', rank: out.length + 1, learned: pattern === hint });
     if (out.length >= limit) break;
   }
   return out;

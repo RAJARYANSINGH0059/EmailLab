@@ -1,7 +1,7 @@
 # FounderSignal: methodology
 
 *Proofr Founding Full-Stack Tech Internship · Raj Aryan Singh · repo: https://github.com/RAJARYANSINGH0059/EmailLab · demo: [add hosted link]*
-*Test status at submission: 29/29 unit tests, 47/47 browser checks, dataset audit OK. Details in `docs/test-report.md`.*
+*Test status at submission: 35/35 unit tests, 47/47 browser checks, dataset audit OK. Details in `docs/test-report.md`.*
 
 ## Approach
 **Problem as I framed it:** cold outreach to founders fails on two things, trust and relevance. Tools that blast templated emails to scraped addresses get ignored (or worse). So I optimised for *explainable relevance* and *honest data*, not volume.
@@ -40,16 +40,32 @@
 |---|---|---|
 | published_personal | founder published it themselves | human pastes address + public https URL (Email Lab) |
 | published_generic | hello@/contact@ on the official site | same |
-| third_party_verified | vendor says deliverable | requires a verifier run (not built; costed below) |
+| third_party_verified | vendor says deliverable | requires a vendor run (not built; costed below) |
+| smtp_accepted | domain's own server accepted the recipient, control address refused | `scripts/smtp-probe.mjs`, run by you with `--confirm` |
 | domain_mx_checked | domain accepts mail | DNS-over-HTTPS MX lookup, domain name only, on click |
 | inferred_unverified | pattern guess | top patterns from name + domain (`first`, `first.last`, `firstlast`, `flast`, `firstl`) |
 | risky | verifier said unknown / catch-all | verifier result |
 | unavailable | nothing permitted found | default |
 
-**Pipeline per founder (bold part: the lab makes the reasoning inspectable):** 1) take domain from the *sourced* website; 2) MX check (detects Google Workspace / Microsoft 365 / Zoho / forwarding, null-MX, non-existent domain); 3) generate ranked hypotheses; 4) look for a *public* source (company contact page, founder's own site/bio); 5) only then, optional paid or self-hosted SMTP verification; 6) record the rung reached.
+**Pipeline per founder:** 1) domain from the *sourced* website; 2) MX check (Google Workspace / Microsoft 365 / Zoho / forwarding, null-MX, dead domain); 3) ranked hypotheses; 4) *pattern inheritance*: if anyone at that domain has published their own address, the company's naming convention reorders the candidates; 5) look for a public source (below); 6) optional SMTP probe; 7) record the rung reached.
 
-**Verification, honestly:** SMTP verification (e.g. Reacher, MIT, needs outbound port 25, returns safe/risky/invalid/unknown) cannot confirm catch-all domains, is often blocked on cloud hosts, and can be greylisted. "Verified" never means "delivered" or "read". Candidate order is a simplicity heuristic, not measured; it should be calibrated on verifier outcomes.
-**What I did not do:** no SMTP probing from the app, no address ever stored from a guess, no vendor key in the repo. **Privacy:** founder names/addresses are personal data (India DPDP Act applies); use only public-source data, minimise storage, honour opt-outs. I am not a lawyer; this needs legal review before scale.
+**Discovery beyond the listing page (ranked by yield vs. risk; all public, none LinkedIn):**
+| Source | What it gives | Risk / limit |
+|---|---|---|
+| Company site: contact, press, careers, `security.txt`, `humans.txt` | generic or named addresses | usually generic; some sites block fetchers |
+| Founder's own site, blog, talk bios, podcast notes | personal address they chose to publish | low volume, high confidence |
+| Package registries (npm/PyPI maintainer pages), arXiv/paper author lines, patents | addresses founders published for their own work | only for technical founders; check each is still current |
+| Press releases and conference speaker pages | contact lines, PR agency addresses | often an agency, not the founder |
+| Public DNS: DMARC `rua`, SPF includes, MX | which provider runs mail, sometimes a monitored company inbox | domain-level only |
+| Pattern inheritance from any published colleague address | company naming convention | a hypothesis, still unverified |
+| Warm paths (mutual events, open-source threads, alumni) | no email needed | slow, not scalable |
+Excluded on purpose: LinkedIn scraping, commit-email harvesting, breach data, buying lists. GitHub's terms bar using harvested data for unsolicited outreach.
+
+**SMTP probe (built, tested, not run on any real domain):** `scripts/smtp-probe.mjs` asks the domain's own mail server whether it would accept a recipient (EHLO → MAIL FROM → RCPT TO → QUIT). It never sends DATA, so no email is delivered. A random control recipient detects catch-all domains: if the control is accepted the result is `risky`, never `accepted`. Greylisting, timeouts and blocks are `unknown`, not rejections. Result rung: `smtp_accepted` (above MX-checked, below any published source or vendor). It must be run from a machine with outbound port 25 and needs `--confirm`; the default is a dry run.
+
+**About a verified sample (honest):** my sandbox has no DNS and no port 25, and I will not contact founders' servers without your go-ahead, so **no real founder address is verified**. What *is* verified: the probe logic against a local mock mail server (accept, reject, catch-all, greylist, unreachable, and "DATA is never sent"), the MX classifier against mocked DNS responses, and the evidence-upgrade rules. To earn the fallback with real data, run the probe yourself on 5–10 domains whose owners publish addresses on their sites, compare against the published addresses, and report the hit rate and unknown rate in this section. [Raj: add your measured numbers here before submitting.]
+
+**Verification limits:** SMTP verification cannot confirm catch-all domains, is often blocked on cloud hosts, can be greylisted, and "accepted" never means "delivered" or "read". Candidate order is a heuristic until calibrated on probe outcomes. **What I did not do:** no probing from the web app, no guess stored as fact, no vendor key in the repo. **Privacy:** founder names and addresses are personal data (India's DPDP Act applies); use public-source data only, minimise storage, honour opt-outs. Not legal advice.
 
 ## Matching and personalisation
 Score (0–100) = sector 35 + skills/projects 30 + opportunity signals 15 + location 10 + shared background 10.

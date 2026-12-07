@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normaliseName, candidateAddresses, domainFromWebsite, classifyMX, lookupMX, buildEvidenceContact, costModel, isValidDomain } from '../src/emaillab.js';
+import { learnPattern, normaliseName, candidateAddresses, domainFromWebsite, classifyMX, lookupMX, buildEvidenceContact, costModel, isValidDomain } from '../src/emaillab.js';
 
 test('name normalisation handles diacritics, suffixes, single names', () => {
   assert.deepEqual(normaliseName('Dr. José Núñez Jr.'), { first: 'jose', last: 'nunez' });
@@ -56,4 +56,14 @@ test('cost model: transparent, zero-key is free, numbers follow listed prices', 
   assert.equal(by.zerobounce.usd, 58.5);     // 3000 * 39/2000
   assert.ok(m.assumptions.catchAllRate > 0);
   assert.equal(costModel({ founders: 100 }).scenarios.find((s) => s.id === 'zerobounce').usd, 39); // minimum purchase
+});
+
+test('pattern inheritance: a published colleague address reorders candidates, still unverified', () => {
+  const hint = learnPattern([{ name: 'Grace Hopper', address: 'g.hopper@acme.com' }, { name: 'Ada Lovelace', address: 'a.lovelace@acme.com' }, { name: 'X Y', address: 'x@other.com' }], 'acme.com');
+  assert.equal(hint, 'f.last');
+  const c = candidateAddresses('Pratik Sharda', 'acme.com', 3, hint);
+  assert.equal(c[0].address, 'p.sharda@acme.com');
+  assert.ok(c[0].learned && c.every((x) => x.status === 'inferred_unverified'));
+  assert.equal(learnPattern([], 'acme.com'), null);
+  assert.equal(learnPattern([{ name: 'A B', address: 'zzz@acme.com' }], 'acme.com'), null);
 });
