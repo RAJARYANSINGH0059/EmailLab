@@ -51,7 +51,7 @@ with sync_playwright() as p:
     pg.click("text=Find startups")
     pg.wait_for_selector(".company")
     n = pg.locator(".company").count()
-    check("15 startups listed", n == 15, str(n))
+    check("22 startups listed", n == 22, str(n))
     first = pg.locator(".company h3").first.inner_text()
     check("top result is an embedded/AI-dev startup", first in ("CraftifAI", "H2Loop AI", "Proxgy", "Aurassure"), first)
     scores = [int(x) for x in pg.locator(".score span").all_inner_texts()]
@@ -64,7 +64,7 @@ with sync_playwright() as p:
     pg.click("#reset-f"); pg.wait_for_selector(".company")
     pg.fill("#q", "fintech" );
     pg.fill("#q", "firmware"); pg.wait_for_timeout(200)
-    check("search narrows results", 0 < pg.locator(".company").count() < 15, str(pg.locator(".company").count()))
+    check("search narrows results", 0 < pg.locator(".company").count() < 22, str(pg.locator(".company").count()))
     pg.fill("#q", ""); pg.select_option("#sec", "cybersecurity"); pg.wait_for_timeout(200)
     check("sector filter works", pg.locator(".company h3").all_inner_texts() == ["Zeron"], str(pg.locator(".company h3").all_inner_texts()))
     pg.select_option("#sec", ""); pg.select_option("#sort", "name"); pg.wait_for_timeout(200)
@@ -170,7 +170,7 @@ with sync_playwright() as p:
 
     # data page
     pg.click("a[data-nav=data]"); pg.wait_for_selector("text=Honest gap")
-    check("data page shows counts", "15" in pg.inner_text("#view") and "36" in pg.inner_text("#view"))
+    check("data page shows counts", "22" in pg.inner_text("#view") and "49" in pg.inner_text("#view"))
     pg.screenshot(path=f"{OUT}/07-data-method.png", full_page=True)
 
     # mobile

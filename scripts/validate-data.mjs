@@ -9,7 +9,7 @@ const need = (cond, msg) => { if (!cond) errs.push(msg); };
 
 for (const s of d.startups) {
   const p = (m) => `${s.name}: ${m}`;
-  need(s.name && s.website?.startsWith('https://'), p('name/website'));
+  need(s.name && (s.website === null || s.website?.startsWith('https://')), p('name/website'));
   need(s.description?.length > 30, p('description'));
   need(s.sectors?.length, p('sectors'));
   need(s.sources?.length >= 1, p('no sources'));

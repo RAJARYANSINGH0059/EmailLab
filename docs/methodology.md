@@ -1,7 +1,7 @@
 # FounderSignal: methodology
 
 *Proofr Founding Full-Stack Tech Internship · Raj Aryan Singh · repo: https://github.com/RAJARYANSINGH0059/EmailLab · demo: [add hosted link]*
-*Test status at submission: 28/28 unit tests, 47/47 browser checks, dataset audit OK. Details in `docs/test-report.md`.*
+*Test status at submission: 29/29 unit tests, 47/47 browser checks, dataset audit OK. Details in `docs/test-report.md`.*
 
 ## Approach
 **Problem as I framed it:** cold outreach to founders fails on two things, trust and relevance. Tools that blast templated emails to scraped addresses get ignored (or worse). So I optimised for *explainable relevance* and *honest data*, not volume.
@@ -26,9 +26,9 @@
 **If I built it as a company (beyond this assignment):** (a) data layer with per-field provenance and freshness, (b) a verification pipeline with explicit result states, (c) Gmail send via OAuth *only after* a user approves each message, with a daily cap, unsubscribe line and suppression list, (d) learn from reply outcomes to calibrate match score and pattern priors. I deliberately did not build (c): the brief says not to email real founders.
 
 ## Data sourcing
-- **Sources used (2):** Google India blog announcement of the Google for Startups Accelerator: India 2026 cohort (primary, 2026-07-08) and Inc42's write-up (secondary, 2026-07-09). Accessed 2026-12-06.
-- **Why this pool:** one official, dated, public list gives an auditable base: 20 startups → 15 retained, 5 excluded. I chose depth of provenance over breadth.
-- **Selection bias, stated plainly:** the 5 exclusions were filtered by the AI / dev-tools / fintech / IoT interests of the demo profile (reasons shown in-app). A different user would need a different filter or a larger pool.
+- **Sources used (4):** (a) Google India blog announcement of the Google for Startups Accelerator: India 2026 cohort (primary, 2026-07-08); (b) Inc42's write-up of that cohort (2026-07-09); (c) Inc42's list of Peak XV Surge 12 (2026-09-29); (d) YourStory's Surge 12 article (2026-09-29), which corroborates six of the seven Surge companies kept. Accessed 2026-12-06. Also reviewed and *not* added: Accel Atoms AI cohort 2026 (5 startups; HQ not stated) and Antler India's cohort (6 named; no founders or HQ named).
+- **Why this pool:** dated public programme announcements give an auditable base: 46 companies reviewed → 22 retained, 24 excluded, each exclusion with a stated reason in-app. Provenance over breadth.
+- **Selection bias, stated plainly:** the Google-cohort exclusions (5) were filtered by the demo profile's interests; the Surge additions were filtered only by an India HQ (8 non-India HQs excluded). Rules differ by source and are documented in-app. Surge sources give no websites, so those 7 have no Email Lab domain.
 - **Record schema:** company facts and signals each carry `source_id`; founders carry `source_id`; titles not stated in a source are recorded as "title not stated", never guessed. Founder `background` is `null` everywhere because no source provides it.
 - **Audit:** `scripts/validate-data.mjs` fails the build if any fact lacks a source, any `unavailable` contact has an address, or any published contact lacks a `source_url`.
 - **Not done:** LinkedIn, mpped, paid databases, scraping behind logins. No mpped code, assets or data copied. Company websites were not fetchable from my environment, so no addresses were verified from them.
@@ -85,7 +85,7 @@ Static SPA: vanilla JS ES modules, no framework, no build step, no backend. `loc
 **Assumptions (not measured, adjustable in-app):** 10% published, 60% finder hit rate, 25% catch-all domains, top-3 patterns cover 70% of real addresses. Under those, guess+verify yields ≈ 525 confirmable + 100 published per 1,000 founders. Prices change; re-check before relying on them.
 
 ## Limitations and trade-offs
-1. **Dataset is small and one-programme:** 15 startups, 36 founders, 2 sources, 0 published emails. Founder titles/backgrounds unknown.
+1. **Dataset is still small:** 22 startups, 49 founders, 4 articles from 2 programmes, 0 published emails. Founder titles/backgrounds unknown.
 2. **Every contact starts Unavailable.** That is truthful, but the demo shows the *method*, not a full contact list.
 3. **Filter bias:** exclusions reflect the demo profile's interests.
 4. **Lexicon matching** misses skills it doesn't list; related-term weights (0.6, ×0.8) are judgement, not fitted.
@@ -107,4 +107,4 @@ Static SPA: vanilla JS ES modules, no framework, no build step, no backend. `loc
 
 ---
 ### Short note: database & founder-email approach (for the form)
-Own DB: 15 AI/dev-tools/fintech/IoT startups and 36 founders from an official Google India cohort announcement plus Inc42, every field source-linked and machine-audited; 5 exclusions disclosed. Founder emails: none published in sources, so all are Unavailable by default; the Email Lab checks MX over DNS, ranks pattern hypotheses labelled *inferred, unverified*, and upgrades an address only when a human attaches a public source URL. Verification via self-hosted Reacher or a paid verifier costs roughly $0–$59 per 1,000 founders under stated assumptions; no guess is ever presented as verified.
+Own DB: 22 India-HQ startups and 49 founders from two accelerator cohorts (Google India 2026, Peak XV Surge 12), every field source-linked and machine-audited; 24 exclusions disclosed with reasons. Founder emails: none published in sources, so all are Unavailable by default; the Email Lab checks MX over DNS, ranks pattern hypotheses labelled *inferred, unverified*, and upgrades an address only when a human attaches a public source URL. Verification via self-hosted Reacher or a paid verifier costs roughly $0–$59 per 1,000 founders under stated assumptions; no guess is ever presented as verified.

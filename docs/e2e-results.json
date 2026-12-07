@@ -30,9 +30,9 @@
     "detail": ""
   },
   {
-    "check": "15 startups listed",
+    "check": "22 startups listed",
     "pass": true,
-    "detail": "15"
+    "detail": "22"
   },
   {
     "check": "top result is an embedded/AI-dev startup",
@@ -62,7 +62,7 @@
   {
     "check": "sort by name",
     "pass": true,
-    "detail": "['Adalat AI', 'Aurassure', 'Binocs']"
+    "detail": "['Adalat AI', 'August AI', 'Aurassure']"
   },
   {
     "check": "company page shows founders w/ sources",

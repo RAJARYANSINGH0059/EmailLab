@@ -242,7 +242,7 @@ function companyView(id) {
   const m = S.profile ? rank(S.profile, [c])[0].match : null;
   mount(view(), html`
     <div class="crumb"><a href="#/discover">← Discover</a></div>
-    <div class="row between"><div><h1>${c.name}</h1><div class="row"><a href="${c.website}" target="_blank" rel="noopener noreferrer">${c.website.replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, '')} ↗</a><span class="muted">· ${c.location.hq} · founded ${c.founded}</span>${confBadge(c.confidence.company)}</div></div>
+    <div class="row between"><div><h1>${c.name}</h1><div class="row">${c.website ? html`<a href="${c.website}" target="_blank" rel="noopener noreferrer">${c.website.replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, '')} ↗</a>` : html`<span class="muted">website not in sources</span>`}<span class="muted">· ${c.location.hq} · founded ${c.founded}</span>${confBadge(c.confidence.company)}</div></div>
       ${m ? html`<div class="score" style="--p:${m.score};width:72px;height:72px"><span style="width:58px;height:58px">${Math.round(m.score)}</span></div>` : ''}</div>
     <p class="lede" style="margin-top:12px">${c.description}</p>
     <div class="grid g2">
@@ -311,7 +311,7 @@ function draftView(cid, idxStr) {
 const selfEmailError = (email) => {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email || '')) return 'Enter your own email on the Profile page first.';
   const dom = email.split('@')[1].toLowerCase();
-  const blocked = DATA.startups.some((s) => { const h = new URL(s.website).hostname.replace(/^www\./, ''); return dom === h || dom.endsWith('.' + h); });
+  const blocked = DATA.startups.filter((s) => s.website).some((s) => { const h = new URL(s.website).hostname.replace(/^www\./, ''); return dom === h || dom.endsWith('.' + h); });
   return blocked ? 'That address is on a startup domain in the database. Test sends must go to your own inbox.' : '';
 };
 function testSend(c, f, key) {

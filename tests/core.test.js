@@ -157,3 +157,18 @@ test('tracker CSV escapes quotes', () => {
   const csv = store.trackerToCSV([{ companyName: 'A "B"', founderName: 'F', status: 'drafted', history: [{ at: '2026-12-06', note: 'x,y' }] }]);
   assert.match(csv, /"A ""B"""/);
 });
+
+import { readFileSync as _rf } from 'node:fs';
+test('dataset: multi-programme, website may be null, every founder source resolves, no email invented', () => {
+  const d = JSON.parse(_rf(new URL('../data/startups.json', import.meta.url)));
+  const ids = new Set(d.sources.map((s) => s.id));
+  assert.equal(d.startups.length, 22);
+  assert.equal(d.meta.counts.sourced, d.startups.length + d.excluded.length);
+  for (const s of d.startups) {
+    assert.ok(s.website === null || s.website.startsWith('https://'));
+    assert.ok(s.founders.length > 0 && s.founders.every((f) => ids.has(f.source_id)));
+    assert.ok(s.signals.every((x) => ids.has(x.source_id)));
+    assert.ok(s.contacts.every((c) => c.status === 'unavailable' && c.address === null));
+  }
+  assert.ok(d.startups.filter((s) => s.website === null).length >= 7);
+});

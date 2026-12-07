@@ -10,7 +10,7 @@
 9. **What's the DoH call exactly?** `GET cloudflare-dns.com/dns-query?name=<domain>&type=MX` (fallback `dns.google/resolve`), only on click, CSP allows only those hosts.
 10. **Security?** CSP, escape-by-default templating (hostile CV test in e2e), allowlisted static server, no secrets.
 11. **Legal/ethical?** Only public sources, no LinkedIn scraping, DPDP considerations for founder personal data, test-send only, opt-out idea. Not legal advice.
-12. **Why only 15 startups?** One official, dated, auditable source beats a big unsourced list; pipeline is repeatable. Say the number; don't inflate.
+12. **Why only 22 startups?** Dated public programme lists with a source per field beat a big unsourced list; the build script is repeatable. Say the number; don't inflate. Know the rule difference: Google cohort filtered by demo interests, Surge by India HQ only.
 13. **What would you do with another week?** More sources; verifier integration; reply-outcome logging; Gmail OAuth with per-message approval and caps.
 14. **What did you not build?** Real sending, SMTP verification, hosted multi-user data, LLM drafts.
 15. **What did the AI assistant do vs you?** [Fill honestly.] Be ready to explain parser, scorer, linter, and ladder line by line.

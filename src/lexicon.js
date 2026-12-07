@@ -17,6 +17,8 @@ export const SECTORS = {
   'voice-ai': 'Voice AI',
   'legal-tech': 'Legal tech',
   climate: 'Climate',
+  health: 'Health',
+  consumer: 'Consumer',
 };
 
 export const LEXICON = [

@@ -25,13 +25,31 @@ const SOURCES = {
     accessed: ACCESSED,
     kind: 'secondary-press',
   },
+  surge_inc42: {
+    id: 'inc42-surge12-2026',
+    title: "Meet The Startups From Peak XV's 'Surge 12'",
+    publisher: 'Inc42 (secondary, trade press)',
+    url: 'https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/',
+    published: '2026-09-29',
+    accessed: ACCESSED,
+    kind: 'secondary-press',
+  },
+  surge_ys: {
+    id: 'yourstory-surge12-2026',
+    title: 'Peak XV selects 18 startups for 12th Surge cohort, doubles down on AI and deep tech',
+    publisher: 'YourStory (secondary, trade press)',
+    url: 'https://yourstory.com/2026/09/peak-xv-selects-18-startups-12th-surge-cohort-doubles-down-ai-deep-tech',
+    published: '2026-09-29',
+    accessed: ACCESSED,
+    kind: 'secondary-press',
+  },
 };
 
 // f(name) -> founder as listed by Inc42. Role is NOT stated by the source, so we say so.
-const f = (name) => ({
+const f = (src) => (name) => ({
   name,
   role: 'Founder (title not stated in source)',
-  source_id: SOURCES.inc42.id,
+  source_id: SOURCES[src].id,
   background: null, // no verified bios: we do not invent any
 });
 
@@ -224,6 +242,33 @@ const companies = [
   },
 ];
 
+// ---- Peak XV Surge 12 (Sep 2026): every listed company with an India HQ. No interest-based filtering. ----
+const SURGE = 'Selected for Peak XV Surge 12 (cohort announced 29 Sep 2026).';
+const surgeCo = (o) => ({
+  website: null, hq_source: 'surge_inc42', india_presence: 'hq', fsrc: 'surge_inc42',
+  hq_note: 'Website is not stated in the sources, so none is stored.',
+  signals: [sig(SURGE, 'surge_inc42'), ...(o.funding ? [sig(`Raised ${o.funding} in total funding (per Inc42).`, 'surge_inc42')] : [])],
+  sources: o.ys === false ? ['surge_inc42'] : ['surge_inc42', 'surge_ys'],
+  ...o,
+});
+const surgeCompanies = [
+  surgeCo({ id: 'kello', name: 'Kello', sectors: ['ai-ml', 'b2b-saas'], keywords: ['recruiting', 'agents', 'talent', 'candidate fit', 'hiring'], hq: 'Bengaluru', founded: 2025,
+    description: 'AI-agent recruiting platform that researches talent pools and explains candidate fit.', founders: ['Mona Gandhi', 'Subramanya Jingade'] }),
+  surgeCo({ id: 'tribe-money', name: 'Tribe Money', sectors: ['fintech', 'ai-ml'], keywords: ['personal finance', 'expenses', 'investments', 'loans', 'aggregation'], hq: 'Delhi NCR', founded: 2025, funding: '$1 Mn', ys: false,
+    description: 'AI personal finance companion that aggregates income, expenses, investments and loans.', founders: ['Aditya Varma', 'Himanshu Arora', 'Nikhil Shanker'] }),
+  surgeCo({ id: 'ulook', name: 'ULOOK', sectors: ['deep-tech', 'iot-embedded', 'ai-ml'], keywords: ['satellite', 'rf sensing', 'radio signals', 'spectrum', 'swarm', 'signal processing'], hq: 'Bengaluru', founded: 2024, funding: '$2.3 Mn',
+    description: 'Autonomous satellite swarms that use RF sensing and AI to detect and track radio signals.', founders: ['Siddhesh Naik', 'Adheesh Boratkar'] }),
+  surgeCo({ id: 'riffle', name: 'Riffle', sectors: ['ai-ml', 'consumer'], keywords: ['music', 'browser', 'collaboration', 'ai co-producer', 'audio'], hq: 'Bengaluru', founded: 2025,
+    description: 'Browser-based collaborative music studio with an AI co-producer.', founders: ['Akshay Deokuliar', 'Anurag Choudhary'] }),
+  surgeCo({ id: 'august-ai', name: 'August AI', sectors: ['ai-ml', 'health'], keywords: ['health', 'symptoms', 'medical reports', 'prescriptions', 'primary care'], hq: 'Bengaluru', founded: 2022, funding: '$3 Mn',
+    description: 'AI health companion that helps users understand symptoms, medical reports and prescriptions.', founders: ['Anuruddh Mishra'] }),
+  surgeCo({ id: 'hoola-health', name: 'Hoola Health', sectors: ['health'], keywords: ['paediatric', 'pediatric', 'child health', 'care services'], hq: 'Bengaluru', founded: 2024, funding: '$5 Mn',
+    description: 'Paediatric care services (formerly BabyMD), with plans to expand into paediatric dentistry.', founders: ['Deeksha Senguttuvan'] }),
+  surgeCo({ id: 'wingit', name: 'Wingit', sectors: ['consumer'], keywords: ['beauty', 'concierge', 'consumer', 'advisors'], hq: 'Gurugram', founded: 2026, funding: '$7 Mn',
+    description: 'At-home beauty concierge where advisors help consumers try products before buying.', founders: ['Nikunj Kothari', 'Saksham Khandelwal'] }),
+];
+companies.push(...surgeCompanies);
+
 // Sourced but deliberately left out of the matching pool (documented, not hidden).
 const excluded = [
   { name: 'Aikenist', reason: 'Healthcare/radiology AI: outside the stated interest areas.' },
@@ -231,6 +276,12 @@ const excluded = [
   { name: 'FlexifyMe', reason: 'Chronic-pain digital health: outside the stated interest areas.' },
   { name: 'Fitsol', reason: 'Carbon/ESG tooling: adjacent at best; low relevance to embedded/AI/fintech focus.' },
   { name: 'Soundverse AI', reason: 'Music GenAI; Inc42 lists HQ as New York.' },
+  // Peak XV Surge 12: India-HQ filter only (Inc42 lists the HQ city for each).
+  ...[['Alma', 'San Francisco'], ['Ditto', 'Berkeley'], ['GameStock', 'New York'], ['hiloop', 'San Francisco'], ['Kindling', 'Sydney'], ['Puralink', 'Sydney'], ['Reinforce Labs', 'Palo Alto'], ['Rosella', 'Sydney']]
+    .map(([name, city]) => ({ name, reason: `Surge 12; Inc42 lists HQ as ${city}, outside India.` })),
+  // Reviewed but not added, because a required field is missing from the sources.
+  ...['K-Dense', 'Dodge.ai', 'Persistence Labs', 'Zingroll', 'LevelPlane'].map((name) => ({ name, reason: 'Accel Atoms AI cohort 2026 (YourStory): HQ not stated, so India base cannot be verified.' })),
+  ...['Resollect', 'Hexo Labs', 'Kenko AI', 'Naptick', 'Aspera Industries', 'MEINE Electric'].map((name) => ({ name, reason: 'Antler India cohort (YourStory, 28 Jul 2026): no founders or HQ named in the source.' })),
 ];
 
 const records = companies.map((c) => ({
@@ -243,7 +294,7 @@ const records = companies.map((c) => ({
   founded: c.founded,
   description: c.description,
   signals: c.signals,
-  founders: c.founders.map(f),
+  founders: c.founders.map(f(c.fsrc || 'inc42')),
   contacts: [
     {
       status: 'unavailable',
@@ -253,8 +304,8 @@ const records = companies.map((c) => ({
   ],
   sources: c.sources.map((s) => SOURCES[s]),
   confidence: {
-    company: 'high',   // two independent publishers agree on the existence and description
-    founders: 'medium', // single secondary source (Inc42) for names; titles not stated
+    company: new Set(c.sources.map((x) => SOURCES[x].publisher)).size >= 2 ? 'high' : 'medium', // 2+ independent publishers = high
+    founders: 'medium', // single secondary source for names (Inc42); titles not stated
     contact: 'none',
   },
 }));
@@ -265,16 +316,18 @@ const out = {
     generated_by: 'scripts/build-data.mjs',
     accessed: ACCESSED,
     selection_note:
-      'Pool = 20 startups in the Google for Startups Accelerator: India 2026 cohort (an official, dated, public announcement), filtered to AI/ML, dev-tools, fintech, deep-tech and IoT/embedded relevance: 15 retained, 5 excluded.',
+      'Pool = two public programme announcements. (1) Google for Startups Accelerator: India 2026 (20 startups; official announcement), filtered by the demo profile\'s AI/ML, dev-tools, fintech, deep-tech and IoT interests: 15 retained, 5 excluded. (2) Peak XV Surge 12 (15 listed by Inc42): all 7 with an India HQ retained, unfiltered by interest. Two further cohorts (Accel Atoms, Antler India) were reviewed and not added because required fields are missing from their sources.',
     counts: {
-      sourced: 20,
+      sourced: records.length + excluded.length,
       retained: records.length,
       excluded: excluded.length,
       founders: records.reduce((n, r) => n + r.founders.length, 0),
       published_emails: 0,
     },
     limitations: [
-      'Single-programme sample: biased toward Google-selected, funded startups.',
+      'Two-programme sample (Google India accelerator, Peak XV Surge 12): biased toward selected, funded startups.',
+      'The Google cohort was filtered by the demo profile\'s interests; the Surge additions were not. Retention rules therefore differ by source.',
+      'Surge companies have no website in the sources, so Email Lab has no domain for them.',
       'Founder titles and bios are not in the sources, so none are stored.',
       'No founder email is published in the sources used; all contacts are marked unavailable.',
     ],

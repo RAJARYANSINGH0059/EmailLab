@@ -4,13 +4,13 @@ Evidence-first startup discovery and founder outreach for job seekers. Built for
 
 **What it does:** upload a CV → rules extract an editable profile → startups are ranked with per-point reasons → open a company → review/edit a traceable draft → send a **test to yourself only** → track status. An **Email Lab** explains, scores and costs founder-email discovery without ever presenting a guess as verified.
 
-**Honest scope:** 15 startups / 36 founders from two public sources about one programme (Google for Startups Founders' Sprint 2026). Zero published founder emails exist in those sources, so every contact is `Unavailable` until a human attaches a public source. Quality over volume; the gap is stated in the app (Data & method).
+**Honest scope:** 22 startups / 49 founders from four public articles about two programmes (Google for Startups Accelerator: India 2026; Peak XV Surge 12). Zero published founder emails exist in those sources, so every contact is `Unavailable` until a human attaches a public source. Quality over volume; the gap is stated in the app (Data & method).
 
 ## Run it
 ```bash
 node -v        # 20+ (tested on 22)
 npm start      # http://localhost:5173  (zero dependencies, no build step)
-npm test       # 28 unit tests
+npm test       # 29 unit tests
 npm run validate-data
 python3 tests/e2e.py   # 47 browser checks; needs `pip install playwright` + chromium, server running
 ```

@@ -3,16 +3,18 @@
     "name": "FounderSignal India startup sample",
     "generated_by": "scripts/build-data.mjs",
     "accessed": "2026-12-06",
-    "selection_note": "Pool = 20 startups in the Google for Startups Accelerator: India 2026 cohort (an official, dated, public announcement), filtered to AI/ML, dev-tools, fintech, deep-tech and IoT/embedded relevance: 15 retained, 5 excluded.",
+    "selection_note": "Pool = two public programme announcements. (1) Google for Startups Accelerator: India 2026 (20 startups; official announcement), filtered by the demo profile's AI/ML, dev-tools, fintech, deep-tech and IoT interests: 15 retained, 5 excluded. (2) Peak XV Surge 12 (15 listed by Inc42): all 7 with an India HQ retained, unfiltered by interest. Two further cohorts (Accel Atoms, Antler India) were reviewed and not added because required fields are missing from their sources.",
     "counts": {
-      "sourced": 20,
-      "retained": 15,
-      "excluded": 5,
-      "founders": 36,
+      "sourced": 46,
+      "retained": 22,
+      "excluded": 24,
+      "founders": 49,
       "published_emails": 0
     },
     "limitations": [
-      "Single-programme sample: biased toward Google-selected, funded startups.",
+      "Two-programme sample (Google India accelerator, Peak XV Surge 12): biased toward selected, funded startups.",
+      "The Google cohort was filtered by the demo profile's interests; the Surge additions were not. Retention rules therefore differ by source.",
+      "Surge companies have no website in the sources, so Email Lab has no domain for them.",
       "Founder titles and bios are not in the sources, so none are stored.",
       "No founder email is published in the sources used; all contacts are marked unavailable."
     ]
@@ -33,6 +35,24 @@
       "publisher": "Inc42 (secondary, trade press)",
       "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
       "published": "2026-07-09",
+      "accessed": "2026-12-06",
+      "kind": "secondary-press"
+    },
+    {
+      "id": "inc42-surge12-2026",
+      "title": "Meet The Startups From Peak XV's 'Surge 12'",
+      "publisher": "Inc42 (secondary, trade press)",
+      "url": "https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/",
+      "published": "2026-09-29",
+      "accessed": "2026-12-06",
+      "kind": "secondary-press"
+    },
+    {
+      "id": "yourstory-surge12-2026",
+      "title": "Peak XV selects 18 startups for 12th Surge cohort, doubles down on AI and deep tech",
+      "publisher": "YourStory (secondary, trade press)",
+      "url": "https://yourstory.com/2026/09/peak-xv-selects-18-startups-12th-surge-cohort-doubles-down-ai-deep-tech",
+      "published": "2026-09-29",
       "accessed": "2026-12-06",
       "kind": "secondary-press"
     }
@@ -1315,6 +1335,541 @@
         "founders": "medium",
         "contact": "none"
       }
+    },
+    {
+      "id": "kello",
+      "name": "Kello",
+      "website": null,
+      "sectors": [
+        "ai-ml",
+        "b2b-saas"
+      ],
+      "keywords": [
+        "recruiting",
+        "agents",
+        "talent",
+        "candidate fit",
+        "hiring"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-surge12-2026",
+        "india_presence": "hq",
+        "note": "Website is not stated in the sources, so none is stored."
+      },
+      "founded": 2025,
+      "description": "AI-agent recruiting platform that researches talent pools and explains candidate fit.",
+      "signals": [
+        {
+          "text": "Selected for Peak XV Surge 12 (cohort announced 29 Sep 2026).",
+          "source_id": "inc42-surge12-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Mona Gandhi",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        },
+        {
+          "name": "Subramanya Jingade",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "inc42-surge12-2026",
+          "title": "Meet The Startups From Peak XV's 'Surge 12'",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        },
+        {
+          "id": "yourstory-surge12-2026",
+          "title": "Peak XV selects 18 startups for 12th Surge cohort, doubles down on AI and deep tech",
+          "publisher": "YourStory (secondary, trade press)",
+          "url": "https://yourstory.com/2026/09/peak-xv-selects-18-startups-12th-surge-cohort-doubles-down-ai-deep-tech",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "tribe-money",
+      "name": "Tribe Money",
+      "website": null,
+      "sectors": [
+        "fintech",
+        "ai-ml"
+      ],
+      "keywords": [
+        "personal finance",
+        "expenses",
+        "investments",
+        "loans",
+        "aggregation"
+      ],
+      "location": {
+        "hq": "Delhi NCR",
+        "source_id": "inc42-surge12-2026",
+        "india_presence": "hq",
+        "note": "Website is not stated in the sources, so none is stored."
+      },
+      "founded": 2025,
+      "description": "AI personal finance companion that aggregates income, expenses, investments and loans.",
+      "signals": [
+        {
+          "text": "Selected for Peak XV Surge 12 (cohort announced 29 Sep 2026).",
+          "source_id": "inc42-surge12-2026"
+        },
+        {
+          "text": "Raised $1 Mn in total funding (per Inc42).",
+          "source_id": "inc42-surge12-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Aditya Varma",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        },
+        {
+          "name": "Himanshu Arora",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        },
+        {
+          "name": "Nikhil Shanker",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "inc42-surge12-2026",
+          "title": "Meet The Startups From Peak XV's 'Surge 12'",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "medium",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "ulook",
+      "name": "ULOOK",
+      "website": null,
+      "sectors": [
+        "deep-tech",
+        "iot-embedded",
+        "ai-ml"
+      ],
+      "keywords": [
+        "satellite",
+        "rf sensing",
+        "radio signals",
+        "spectrum",
+        "swarm",
+        "signal processing"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-surge12-2026",
+        "india_presence": "hq",
+        "note": "Website is not stated in the sources, so none is stored."
+      },
+      "founded": 2024,
+      "description": "Autonomous satellite swarms that use RF sensing and AI to detect and track radio signals.",
+      "signals": [
+        {
+          "text": "Selected for Peak XV Surge 12 (cohort announced 29 Sep 2026).",
+          "source_id": "inc42-surge12-2026"
+        },
+        {
+          "text": "Raised $2.3 Mn in total funding (per Inc42).",
+          "source_id": "inc42-surge12-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Siddhesh Naik",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        },
+        {
+          "name": "Adheesh Boratkar",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "inc42-surge12-2026",
+          "title": "Meet The Startups From Peak XV's 'Surge 12'",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        },
+        {
+          "id": "yourstory-surge12-2026",
+          "title": "Peak XV selects 18 startups for 12th Surge cohort, doubles down on AI and deep tech",
+          "publisher": "YourStory (secondary, trade press)",
+          "url": "https://yourstory.com/2026/09/peak-xv-selects-18-startups-12th-surge-cohort-doubles-down-ai-deep-tech",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "riffle",
+      "name": "Riffle",
+      "website": null,
+      "sectors": [
+        "ai-ml",
+        "consumer"
+      ],
+      "keywords": [
+        "music",
+        "browser",
+        "collaboration",
+        "ai co-producer",
+        "audio"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-surge12-2026",
+        "india_presence": "hq",
+        "note": "Website is not stated in the sources, so none is stored."
+      },
+      "founded": 2025,
+      "description": "Browser-based collaborative music studio with an AI co-producer.",
+      "signals": [
+        {
+          "text": "Selected for Peak XV Surge 12 (cohort announced 29 Sep 2026).",
+          "source_id": "inc42-surge12-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Akshay Deokuliar",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        },
+        {
+          "name": "Anurag Choudhary",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "inc42-surge12-2026",
+          "title": "Meet The Startups From Peak XV's 'Surge 12'",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        },
+        {
+          "id": "yourstory-surge12-2026",
+          "title": "Peak XV selects 18 startups for 12th Surge cohort, doubles down on AI and deep tech",
+          "publisher": "YourStory (secondary, trade press)",
+          "url": "https://yourstory.com/2026/09/peak-xv-selects-18-startups-12th-surge-cohort-doubles-down-ai-deep-tech",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "august-ai",
+      "name": "August AI",
+      "website": null,
+      "sectors": [
+        "ai-ml",
+        "health"
+      ],
+      "keywords": [
+        "health",
+        "symptoms",
+        "medical reports",
+        "prescriptions",
+        "primary care"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-surge12-2026",
+        "india_presence": "hq",
+        "note": "Website is not stated in the sources, so none is stored."
+      },
+      "founded": 2022,
+      "description": "AI health companion that helps users understand symptoms, medical reports and prescriptions.",
+      "signals": [
+        {
+          "text": "Selected for Peak XV Surge 12 (cohort announced 29 Sep 2026).",
+          "source_id": "inc42-surge12-2026"
+        },
+        {
+          "text": "Raised $3 Mn in total funding (per Inc42).",
+          "source_id": "inc42-surge12-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Anuruddh Mishra",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "inc42-surge12-2026",
+          "title": "Meet The Startups From Peak XV's 'Surge 12'",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        },
+        {
+          "id": "yourstory-surge12-2026",
+          "title": "Peak XV selects 18 startups for 12th Surge cohort, doubles down on AI and deep tech",
+          "publisher": "YourStory (secondary, trade press)",
+          "url": "https://yourstory.com/2026/09/peak-xv-selects-18-startups-12th-surge-cohort-doubles-down-ai-deep-tech",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "hoola-health",
+      "name": "Hoola Health",
+      "website": null,
+      "sectors": [
+        "health"
+      ],
+      "keywords": [
+        "paediatric",
+        "pediatric",
+        "child health",
+        "care services"
+      ],
+      "location": {
+        "hq": "Bengaluru",
+        "source_id": "inc42-surge12-2026",
+        "india_presence": "hq",
+        "note": "Website is not stated in the sources, so none is stored."
+      },
+      "founded": 2024,
+      "description": "Paediatric care services (formerly BabyMD), with plans to expand into paediatric dentistry.",
+      "signals": [
+        {
+          "text": "Selected for Peak XV Surge 12 (cohort announced 29 Sep 2026).",
+          "source_id": "inc42-surge12-2026"
+        },
+        {
+          "text": "Raised $5 Mn in total funding (per Inc42).",
+          "source_id": "inc42-surge12-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Deeksha Senguttuvan",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "inc42-surge12-2026",
+          "title": "Meet The Startups From Peak XV's 'Surge 12'",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        },
+        {
+          "id": "yourstory-surge12-2026",
+          "title": "Peak XV selects 18 startups for 12th Surge cohort, doubles down on AI and deep tech",
+          "publisher": "YourStory (secondary, trade press)",
+          "url": "https://yourstory.com/2026/09/peak-xv-selects-18-startups-12th-surge-cohort-doubles-down-ai-deep-tech",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
+    },
+    {
+      "id": "wingit",
+      "name": "Wingit",
+      "website": null,
+      "sectors": [
+        "consumer"
+      ],
+      "keywords": [
+        "beauty",
+        "concierge",
+        "consumer",
+        "advisors"
+      ],
+      "location": {
+        "hq": "Gurugram",
+        "source_id": "inc42-surge12-2026",
+        "india_presence": "hq",
+        "note": "Website is not stated in the sources, so none is stored."
+      },
+      "founded": 2026,
+      "description": "At-home beauty concierge where advisors help consumers try products before buying.",
+      "signals": [
+        {
+          "text": "Selected for Peak XV Surge 12 (cohort announced 29 Sep 2026).",
+          "source_id": "inc42-surge12-2026"
+        },
+        {
+          "text": "Raised $7 Mn in total funding (per Inc42).",
+          "source_id": "inc42-surge12-2026"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Nikunj Kothari",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        },
+        {
+          "name": "Saksham Khandelwal",
+          "role": "Founder (title not stated in source)",
+          "source_id": "inc42-surge12-2026",
+          "background": null
+        }
+      ],
+      "contacts": [
+        {
+          "status": "unavailable",
+          "address": null,
+          "note": "No published email found in the sources used. Company sites could not be fetched in the build session, so none was verified. No address has been guessed or stored."
+        }
+      ],
+      "sources": [
+        {
+          "id": "inc42-surge12-2026",
+          "title": "Meet The Startups From Peak XV's 'Surge 12'",
+          "publisher": "Inc42 (secondary, trade press)",
+          "url": "https://inc42.com/buzz/meet-the-startups-from-peak-xvs-surge-12/",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        },
+        {
+          "id": "yourstory-surge12-2026",
+          "title": "Peak XV selects 18 startups for 12th Surge cohort, doubles down on AI and deep tech",
+          "publisher": "YourStory (secondary, trade press)",
+          "url": "https://yourstory.com/2026/09/peak-xv-selects-18-startups-12th-surge-cohort-doubles-down-ai-deep-tech",
+          "published": "2026-09-29",
+          "accessed": "2026-12-06",
+          "kind": "secondary-press"
+        }
+      ],
+      "confidence": {
+        "company": "high",
+        "founders": "medium",
+        "contact": "none"
+      }
     }
   ],
   "excluded": [
@@ -1337,6 +1892,82 @@
     {
       "name": "Soundverse AI",
       "reason": "Music GenAI; Inc42 lists HQ as New York."
+    },
+    {
+      "name": "Alma",
+      "reason": "Surge 12; Inc42 lists HQ as San Francisco, outside India."
+    },
+    {
+      "name": "Ditto",
+      "reason": "Surge 12; Inc42 lists HQ as Berkeley, outside India."
+    },
+    {
+      "name": "GameStock",
+      "reason": "Surge 12; Inc42 lists HQ as New York, outside India."
+    },
+    {
+      "name": "hiloop",
+      "reason": "Surge 12; Inc42 lists HQ as San Francisco, outside India."
+    },
+    {
+      "name": "Kindling",
+      "reason": "Surge 12; Inc42 lists HQ as Sydney, outside India."
+    },
+    {
+      "name": "Puralink",
+      "reason": "Surge 12; Inc42 lists HQ as Sydney, outside India."
+    },
+    {
+      "name": "Reinforce Labs",
+      "reason": "Surge 12; Inc42 lists HQ as Palo Alto, outside India."
+    },
+    {
+      "name": "Rosella",
+      "reason": "Surge 12; Inc42 lists HQ as Sydney, outside India."
+    },
+    {
+      "name": "K-Dense",
+      "reason": "Accel Atoms AI cohort 2026 (YourStory): HQ not stated, so India base cannot be verified."
+    },
+    {
+      "name": "Dodge.ai",
+      "reason": "Accel Atoms AI cohort 2026 (YourStory): HQ not stated, so India base cannot be verified."
+    },
+    {
+      "name": "Persistence Labs",
+      "reason": "Accel Atoms AI cohort 2026 (YourStory): HQ not stated, so India base cannot be verified."
+    },
+    {
+      "name": "Zingroll",
+      "reason": "Accel Atoms AI cohort 2026 (YourStory): HQ not stated, so India base cannot be verified."
+    },
+    {
+      "name": "LevelPlane",
+      "reason": "Accel Atoms AI cohort 2026 (YourStory): HQ not stated, so India base cannot be verified."
+    },
+    {
+      "name": "Resollect",
+      "reason": "Antler India cohort (YourStory, 28 Jul 2026): no founders or HQ named in the source."
+    },
+    {
+      "name": "Hexo Labs",
+      "reason": "Antler India cohort (YourStory, 28 Jul 2026): no founders or HQ named in the source."
+    },
+    {
+      "name": "Kenko AI",
+      "reason": "Antler India cohort (YourStory, 28 Jul 2026): no founders or HQ named in the source."
+    },
+    {
+      "name": "Naptick",
+      "reason": "Antler India cohort (YourStory, 28 Jul 2026): no founders or HQ named in the source."
+    },
+    {
+      "name": "Aspera Industries",
+      "reason": "Antler India cohort (YourStory, 28 Jul 2026): no founders or HQ named in the source."
+    },
+    {
+      "name": "MEINE Electric",
+      "reason": "Antler India cohort (YourStory, 28 Jul 2026): no founders or HQ named in the source."
     }
   ]
 }
